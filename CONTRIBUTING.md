@@ -9,7 +9,13 @@ For every user-facing change, update the design notebook before release. A study
 5. Test the complete task and recovery with fictional information, including denied permissions, failed storage, large text, and audio off. Keep an honest record of which browsers and devices were tested.
 6. Name the next usability question. Before claiming a benefit, observe people using the feature with appropriate consent and institutional guidance. Do not put recordings or identifiable participant data in this repository.
 
-## This release: a note fails to save
+## This release: a home board that does not require reading
+
+Reviewed December 6, 2026. [Cannings et al.](https://aging.jmir.org/2024/1/e56055/) reported participant appreciation of the Home control, care-partner concerns about unfamiliar pictures, and differences in how much help participants needed. [Medhi et al.](https://www.microsoft.com/en-us/research/publication/text-free-user-interfaces-for-illiterate-and-semi-literate-users-2/) tested text-free apps with adults with little or no literacy, not a dementia cohort. Keep navigation in fixed positions within each language and let families supply familiar photos and recordings. Do not infer that four widgets is optimal or that everyone will recognize a microphone or a check mark.
+
+Our 20 packs use total speakers rather than native speakers only (Ethnologue 29th edition, 2026). These are draft translations. Before testing with patients, ask native readers, including an older adult and a care partner, to review labels, instructions and the difference between failed and unconfirmed saves. Test picture-only tasks independently of hearing, reading and speech availability. Log the kinds of cue and the number of prompts people actually need; do not record real personal information in the repository. Allow scrolling when zoom or large type requires it.
+
+## Previous release: a note fails to save
 
 **Review date:** December 6, 2026. The evidence is related, not a trial of failed-save warnings.
 
