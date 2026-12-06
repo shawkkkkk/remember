@@ -1,4 +1,5 @@
 /* Reading surfaces stay opaque. Only the outer frame and icon lenses catch light. */
+.save-warning{margin:1rem auto;padding:clamp(1rem,3vw,1.6rem);border:2px solid #835725;border-left-width:.5rem;background:#fff5df;color:#302517;border-radius:1rem;overflow-wrap:anywhere}.save-warning h2{font-size:1.65rem;line-height:1.25;margin:0 0 .5rem}.save-warning p{margin:.2rem 0}.save-warning .row{margin-top:.75rem}
 :root{--paper:#f2f5f0;--ink:#152d27;--muted:#3d554d;--green:#164d42;--edge:#aebdb4;--control:#687c73;--card:#fffefa;--hero:#eff5ef;--focus:#754207;--frame:linear-gradient(145deg,#fffffff2 4%,#f7ffff42 35%,#a8bec58a 61%,#fffffff0 94%);--rim:inset 0 2px 1px #ffffffe8,inset 1px 0 1px #ffffffb3,inset 0 -2px 2px #728e8a42,0 3px 8px #203f3210}
 :root[data-text=large]{font-size:125%}:root[data-text=extra]{font-size:150%}
 body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;font-size:1.25rem;line-height:1.5;background-color:var(--paper);color:var(--ink)}
