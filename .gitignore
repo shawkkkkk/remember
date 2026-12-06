@@ -1,0 +1,8 @@
+.openai/
+.spec-cache/
+.studio/
+node_modules/
+.env
+.env.*
+.DS_Store
+*.tgz
