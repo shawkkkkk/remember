@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Remember · synthetic audio check</title><h1>Browser audio check</h1><p>Uses a generated tone, not the microphone. No recordings are stored.</p><button id="run">Run audio check</button><p role="status" id="result">Ready.</p>
+<script>
+const script=document.createElement('script');script.src=location.pathname.startsWith('/test/')?'../dist/voice-note.js':'voice-note.js';document.head.append(script);
+const run=document.querySelector('#run'),result=document.querySelector('#result');run.onclick=async()=>{
+ run.disabled=true;let ctx,osc,track;try{ctx=new AudioContext();await ctx.resume();const dest=ctx.createMediaStreamDestination();osc=ctx.createOscillator();osc.connect(dest);osc.start();track=dest.stream.getAudioTracks()[0];
+ let pass,fail;const done=new Promise((r,j)=>{pass=r;fail=j;});let duration=0;
+ const v=RememberVoiceNote.create({getStream:async()=>dest.stream,makeRecorder:s=>new MediaRecorder(s,{audioBitsPerSecond:32000}),
+ write:async d=>{const decoded=await ctx.decodeAudioData(await d.blob.arrayBuffer());duration=decoded.duration;if(duration<.1||!d.blob.size)throw Error('invalid audio');},
+ notify:s=>{result.textContent=s.state;if(s.state==='saved')pass();else if(['unsaved','unavailable'].includes(s.state))fail(Error(s.message));}});
+ await v.start();setTimeout(()=>v.stop('interrupted'),500);await done;
+ result.textContent=track.readyState==='ended'?'PASS: encoded and decoded a synthetic note; interruption released the track.':'FAIL: track is still live.';
+ }catch(e){result.textContent='FAIL: '+e.message;}finally{if(osc)osc.stop();track?.stop();if(ctx)await ctx.close();run.disabled=false;}};
+</script></html>

@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f2f5f0"><meta name="description" content="A quiet daily companion. Hear today's plan and find familiar people and things.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Remember · My day</title><link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="display.css"><script defer src="display.js"></script><script defer src="core.js"></script><script defer src="voice-note.js"></script><script defer src="app.js"></script></head>
+<body><a class="skip" href="#main" id="skip">Skip to my board</a><header class="wrap"><div class="mast"><a href="#home" class="brand" aria-label="Remember home"><img src="mark.svg" width="44" height="44" alt="">Remember</a><div class="tools"><button type="button" id="display-open" aria-haspopup="dialog" aria-controls="display-panel"><span class="aa" aria-hidden="true">Aa</span>Display</button><button id="setup" class="quiet"></button></div></div></header>
+<dialog id="display-panel" aria-labelledby="display-heading"><div class="dialog-body"><h2 id="display-heading">Display settings</h2><p class="dialog-intro">Choose what is easiest to see.</p>
+<fieldset><legend>Text size</legend><div class="choices"><label><input type="radio" name="text-size" value="standard" checked>Standard</label><label><input type="radio" name="text-size" value="large">Large</label><label><input type="radio" name="text-size" value="extra">Extra large</label></div></fieldset>
+<fieldset><legend>Appearance</legend><div class="choices"><label><input type="radio" name="finish" value="glass" checked>Soft glass</label><label><input type="radio" name="finish" value="solid">Solid</label></div><p class="dialog-hint">Solid removes shine and transparency.</p></fieldset>
+<p id="display-status" role="status"></p><button type="button" id="display-done" class="primary">Done</button></div></dialog>
+<main id="main" tabindex="-1" class="wrap"></main><div id="notice" role="status"></div>
+<footer class="wrap"><span><i></i> Personal tablet edition</span><span id="sample"></span></footer></body></html>
