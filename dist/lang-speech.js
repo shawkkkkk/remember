@@ -1,0 +1,22 @@
+RememberLanguages.group('speechSettings automaticVoice pace usualPace slowerPace tryVoice samplePhrase useVoice', {
+en:'Reading voice|Choose automatically|Speaking pace|Usual pace|A little slower|Try this voice|Hello. It’s a good time to take a break.|Save voice settings',
+zh:'朗读声音|自动选择|语速|正常|稍慢|试听|你好。现在可以休息一下。|保存语音设置',
+hi:'पढ़ने की आवाज़|अपने आप चुनें|बोलने की गति|सामान्य|थोड़ी धीमी|आवाज़ सुनें|नमस्ते। अभी थोड़ा आराम कर सकते हैं।|आवाज़ की सेटिंग सहेजें',
+es:'Voz de lectura|Elegir automáticamente|Ritmo al hablar|Normal|Un poco más lento|Probar esta voz|Hola. Es un buen momento para descansar.|Guardar ajustes de voz',
+ar:'صوت القراءة|اختيار تلقائي|سرعة الكلام|عادية|أبطأ قليلًا|جرّب هذا الصوت|مرحبًا. هذا وقت مناسب للاستراحة.|حفظ إعدادات الصوت',
+fr:'Voix de lecture|Choix automatique|Débit|Habituel|Un peu plus lent|Écouter cette voix|Bonjour. C’est le moment de faire une petite pause.|Enregistrer les réglages de voix',
+bn:'পড়ে শোনানোর কণ্ঠ|নিজে থেকে বেছে নিন|কথার গতি|স্বাভাবিক|একটু ধীরে|কণ্ঠ শুনুন|নমস্কার। এখন একটু বিশ্রাম নেওয়া যায়।|কণ্ঠের সেটিংস সংরক্ষণ করুন',
+pt:'Voz de leitura|Escolher automaticamente|Ritmo da fala|Normal|Um pouco mais devagar|Ouvir esta voz|Olá. É uma boa hora para fazer uma pausa.|Salvar ajustes de voz',
+id:'Suara bacaan|Pilih otomatis|Kecepatan bicara|Biasa|Sedikit lebih lambat|Coba suara ini|Halo. Sekarang waktu yang baik untuk beristirahat.|Simpan pengaturan suara',
+ur:'پڑھنے کی آواز|خودکار انتخاب|بولنے کی رفتار|عام رفتار|کچھ آہستہ|یہ آواز سنیں|سلام۔ ابھی تھوڑا آرام کر سکتے ہیں۔|آواز کی ترتیبات محفوظ کریں',
+ru:'Голос для чтения|Выбрать автоматически|Темп речи|Обычный|Немного медленнее|Послушать голос|Здравствуйте. Можно немного отдохнуть.|Сохранить настройки голоса',
+de:'Vorlesestimme|Automatisch auswählen|Sprechtempo|Normal|Etwas langsamer|Stimme anhören|Hallo. Jetzt ist ein guter Moment für eine Pause.|Stimmeinstellungen speichern',
+ja:'読み上げ音声|自動で選ぶ|話す速さ|ふつう|少しゆっくり|声を聞く|こんにちは。少し休憩しませんか。|音声設定を保存',
+pcm:'Voice wey go read|Make e choose by imself|How fast e go talk|Normal speed|Small small|Hear dis voice|Hello. Now na good time to rest small.|Save di voice settings',
+arz:'صوت القراية|اختار تلقائي|سرعة الكلام|عادية|أبطأ شوية|اسمع الصوت ده|أهلًا. دلوقتي وقت كويس ترتاح شوية.|احفظ إعدادات الصوت',
+mr:'वाचनाचा आवाज|आपोआप निवडा|बोलण्याचा वेग|नेहमीचा|थोडा हळू|आवाज ऐका|नमस्कार. आता थोडी विश्रांती घेऊ या.|आवाजाची सेटिंग जतन करा',
+vi:'Giọng đọc|Tự động chọn|Tốc độ nói|Bình thường|Chậm hơn một chút|Nghe thử giọng này|Xin chào. Bây giờ mình có thể nghỉ một lát.|Lưu cài đặt giọng nói',
+te:'చదివే స్వరం|స్వయంగా ఎంచుకోండి|మాట్లాడే వేగం|సాధారణం|కొంచెం నెమ్మదిగా|ఈ స్వరం వినండి|నమస్కారం. ఇప్పుడు కొద్దిసేపు విశ్రాంతి తీసుకుందాం.|స్వర అమరికలు భద్రపరచండి',
+sw:'Sauti ya kusoma|Chagua kiotomatiki|Kasi ya kuzungumza|Kawaida|Polepole kidogo|Sikiliza sauti hii|Habari. Huu ni wakati mzuri wa kupumzika kidogo.|Hifadhi mipangilio ya sauti',
+ha:'Muryar karatu|Zaɓi ta atomatik|Saurin magana|Na yau da kullum|A hankali kaɗan|Saurari wannan muryar|Sannu. Yanzu lokaci ne mai kyau na ɗan hutu.|Ajiye saitin murya'
+});

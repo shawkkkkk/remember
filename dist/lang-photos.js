@@ -1,0 +1,22 @@
+RememberLanguages.group('photos photoWidget wallpaper nonePhoto color usePhotos previousImage chooseImage', {
+en:'My photos|Show a photo on the four-tile home|Background|None|Color|Save photo settings|Previous photo|Choose this photo',
+zh:'我的照片|在四格主页上显示照片|背景|无|颜色|保存照片设置|上一张照片|选择这张照片',
+hi:'मेरी तस्वीरें|चार विकल्पों वाली होम स्क्रीन पर तस्वीर दिखाएँ|पृष्ठभूमि|कोई नहीं|रंग|तस्वीर की सेटिंग सहेजें|पिछली तस्वीर|यह तस्वीर चुनें',
+es:'Mis fotos|Mostrar una foto junto a los cuatro botones|Fondo|Ninguno|Color|Guardar ajustes de fotos|Foto anterior|Elegir esta foto',
+ar:'صوري|إظهار صورة مع المربعات الأربعة|الخلفية|بدون|اللون|حفظ إعدادات الصور|الصورة السابقة|اختيار هذه الصورة',
+fr:'Mes photos|Afficher une photo avec les quatre boutons|Arrière-plan|Aucun|Couleur|Enregistrer les réglages des photos|Photo précédente|Choisir cette photo',
+bn:'আমার ছবি|চারটি ঘরের সঙ্গে একটি ছবি দেখান|পটভূমি|কোনোটিই নয়|রং|ছবির সেটিংস সংরক্ষণ করুন|আগের ছবি|এই ছবিটি বাছুন',
+pt:'Minhas fotos|Mostrar uma foto junto aos quatro botões|Fundo|Nenhum|Cor|Salvar ajustes das fotos|Foto anterior|Escolher esta foto',
+id:'Foto saya|Tampilkan satu foto di beranda empat tombol|Latar belakang|Tidak ada|Warna|Simpan pengaturan foto|Foto sebelumnya|Pilih foto ini',
+ur:'میری تصاویر|چار خانوں والی اسکرین پر ایک تصویر دکھائیں|پس منظر|کوئی نہیں|رنگ|تصویر کی ترتیبات محفوظ کریں|پچھلی تصویر|یہ تصویر چنیں',
+ru:'Мои фото|Показывать фото рядом с четырьмя плитками|Фон|Нет|Цвет|Сохранить настройки фото|Предыдущее фото|Выбрать это фото',
+de:'Meine Fotos|Ein Foto neben den vier Kacheln zeigen|Hintergrund|Keiner|Farbe|Fotoeinstellungen speichern|Vorheriges Foto|Dieses Foto wählen',
+ja:'私の写真|4つのボタンと一緒に写真を表示|背景|なし|色|写真の設定を保存|前の写真|この写真を選ぶ',
+pcm:'My fotos|Show one foto with di four buttons|Background|None|Colour|Save foto settings|Foto before dis one|Choose dis foto',
+arz:'صوري|اعرض صورة مع الأربع خانات|الخلفية|من غير|اللون|احفظ إعدادات الصور|الصورة اللي فاتت|اختار الصورة دي',
+mr:'माझे फोटो|चार चौकटींबरोबर एक फोटो दाखवा|पार्श्वभूमी|काहीही नाही|रंग|फोटो सेटिंग जतन करा|मागचा फोटो|हा फोटो निवडा',
+vi:'Ảnh của tôi|Hiện một ảnh cùng bốn ô trên trang chủ|Hình nền|Không có|Màu|Lưu cài đặt ảnh|Ảnh trước|Chọn ảnh này',
+te:'నా ఫోటోలు|నాలుగు బటన్లతో పాటు ఒక ఫోటోను చూపించండి|నేపథ్యం|ఏదీ లేదు|రంగు|ఫోటో అమరికలు దాచండి|మునుపటి ఫోటో|ఈ ఫోటో ఎంచుకోండి',
+sw:'Picha zangu|Onyesha picha pamoja na vitufe vinne|Mandharinyuma|Hakuna|Rangi|Hifadhi mipangilio ya picha|Picha iliyotangulia|Chagua picha hii',
+ha:'Hotunana|Nuna hoto tare da maɓallai huɗu|Bango|Babu|Launi|Ajiye saitunan hoto|Hoton baya|Zaɓi wannan hoton'
+});
