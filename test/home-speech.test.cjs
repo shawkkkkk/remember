@@ -6,8 +6,8 @@ const regular={name:'Local',lang:'en-US',voiceURI:'basic',localService:true,defa
 const enhanced={name:'Alex (Enhanced)',lang:'en-GB',voiceURI:'high',localService:true};
 const remote={name:'Cloud Premium',lang:'en-US',voiceURI:'remote',localService:false};
 function setup(){
- const fields={},calls=[],notes=[];const win={addEventListener(){},speechSynthesis:{getVoices:()=>[regular,remote,enhanced],speak:u=>calls.push(u)},SpeechSynthesisUtterance:class{constructor(text){this.text=text;}}};
- const ctx=vm.createContext({window:win,C,L,document:{},language:'en',model:{person:{photo:'person-img'},plans:[]},T:k=>k,esc:String,analog:()=>'',art:k=>k,fmtTime:()=>'',dayName:()=>'',sampleText:String,fmtMinute:String,boardHome:()=>'<nav>four tiles</nav>',notice:k=>notes.push(k),stopSound(){},go(){},keepOpen(){},btn:()=>'',current:()=>new Date(2026,1,1,12,0),route:'home',photoData:async f=>f.src,$:id=>fields[id]||(fields[id]={files:[],isConnected:true}),attempt(fn){const next=structuredClone(ctx.model);fn(next);ctx.model=next;return true;}});
+ const fields={},calls=[],notes=[];const win={dispatchEvent(){},addEventListener(){},speechSynthesis:{getVoices:()=>[regular,remote,enhanced],speak:u=>calls.push(u)},SpeechSynthesisUtterance:class{constructor(text){this.text=text;}}};
+ const ctx=vm.createContext({window:win,CustomEvent:class{},C,L,document:{},language:'en',model:{person:{photo:'person-img'},plans:[]},T:k=>k,esc:String,analog:()=>'',art:k=>k,fmtTime:()=>'',dayName:()=>'',sampleText:String,fmtMinute:String,boardHome:()=>'<nav>four tiles</nav>',notice:k=>notes.push(k),stopSound(){},go(){},keepOpen(){},btn:()=>'',current:()=>new Date(2026,1,1,12,0),route:'home',photoData:async f=>f.src,$:id=>fields[id]||(fields[id]={files:[],isConnected:true}),attempt(fn){const next=structuredClone(ctx.model);fn(next);ctx.model=next;return true;}});
  const run=s=>vm.runInContext(s,ctx);run(read('speech.js'));run(read('support.js'));return {ctx,run,fields,win,calls,notes};
 }
 test('automatic voice favors matching, explicitly enhanced local speech; user choice wins',()=>{
